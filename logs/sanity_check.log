@@ -1,0 +1,15 @@
+Sun Mar 29 22:42:45 2026 - Début du script de vérification (Sanity Check).
+Sun Mar 29 22:42:51 2026 - INFO: 81853 annonces lues depuis ./data/raw/tabular/listings.csv.
+Sun Mar 29 22:42:51 2026 - FATAL: Erreur lors de la lecture de reviews.csv: name 'REVIEWS_CSV_PATH' is not defined
+Sun Mar 29 22:43:12 2026 - Début du script de vérification (Sanity Check).
+Sun Mar 29 22:43:17 2026 - INFO: 81853 annonces lues depuis ./data/raw/tabular/listings.csv.
+Sun Mar 29 22:43:17 2026 - FATAL: Erreur lors de la lecture de reviews.csv: name 'REVIEWS_CSV_PATH' is not defined
+Sun Mar 29 22:45:21 2026 - Début du script de vérification (Sanity Check).
+Sun Mar 29 22:45:26 2026 - INFO: 81853 annonces lues depuis ./data/raw/tabular/listings.csv.
+Sun Mar 29 22:45:30 2026 - INFO: 81853 commentaires lus depuis ./data/raw/tabular/listings.csv.
+Sun Mar 29 22:45:30 2026 - Vérification de l'existence des images pour chaque annonce...
+Sun Mar 29 22:45:39 2026 - WARNING: 78809 images manquantes pour les IDs: [2930838, 2749795, 2843683, 2881904, 2895690, 3015961, 3189532, 14757, 113011, 45967]...
+Sun Mar 29 22:45:39 2026 - Vérification de l'existence des fichiers texte pour chaque commentaire...
+Sun Mar 29 22:45:53 2026 - WARNING: 81813 fichiers texte manquants pour les IDs de commentaires: [2719440, 2721397, 2726092, 2726327, 2727929, 2729247, 2732500, 2733196, 2735222, 2738129]...
+Sun Mar 29 22:45:53 2026 - Sanity Check GLOBAL: AVERTISSEMENT. Des incohérences ont été détectées.
+Sun Mar 29 22:45:53 2026 - Fin du script de vérification (Sanity Check).
