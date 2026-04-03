@@ -72,39 +72,6 @@ python scripts/03_sanity_check.py
 
 Les logs d'exécution de chaque script seront disponibles dans le dossier logs/
 
-4. Audit des Données (Résultats du Sanity Check)
-
-Après l'exécution des scripts d'ingestion et de vérification, voici les résultats quantitatifs obtenus, reflétant l'état final de notre Data Lake pour la Phase 1 :
-
-Nombre total d'annonces (listings) dans listings.csv : [À remplir : nombre total de lignes dans listings.csv]
-
-Nombre total de commentaires (reviews) dans reviews.csv : [À remplir : nombre total de lignes dans reviews.csv]
-
-Ingestion des Images (01_ingestion_images.py)
-
-Images téléchargées avec succès : [À remplir : nombre d'images réellement téléchargées]
-
-Images ignorées (déjà existantes) : [À remplir : nombre d'images qui existaient déjà et n'ont pas été re-téléchargées]
-
-Erreurs de téléchargement d'images : [À remplir : nombre d'erreurs rencontrées lors du téléchargement des images]
-
-Taux de réussite de l'ingestion d'images : [À remplir : (Images téléchargées avec succès / Nombre total d'annonces) * 100]% (ou un calcul pertinent)
-
-Ingestion des Commentaires (02_ingestion_textes.py)
-
-Fichiers texte de commentaires sauvegardés avec succès : [À remplir : nombre de fichiers texte réellement sauvegardés]
-
-Fichiers texte ignorés (déjà existants) : [À remplir : nombre de fichiers texte qui existaient déjà et n'ont pas été re-sauvegardés]
-
-Erreurs de sauvegarde de commentaires : [À remplir : nombre d'erreurs rencontrées lors de la sauvegarde des commentaires]
-
-Taux de réussite de l'ingestion des commentaires : [À remplir : (Fichiers texte sauvegardés avec succès / Nombre total de commentaires) * 100]% (ou un calcul pertinent)
-
-5. Bilan du Sanity Check (03_sanity_check.py)
-
-Images manquantes (référencées dans listings.csv mais non trouvées dans data/raw/images/) : [À remplir : nombre d'images manquantes]
-
-Fichiers texte de commentaires manquants (référencés dans reviews.csv mais non trouvés dans data/raw/texts/) : [À remplir : nombre de fichiers texte manquants]
 
 
 

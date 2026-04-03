@@ -1,0 +1,6 @@
+id,name,neighbourhood_cleansed,calculated_host_listings_count,price,property_type,room_type,availability_365,host_response_time,host_response_rate,latitude,longitude,Standardization_Score,Neighborhood_Impact
+2871271,Comfortable two-room apartment.,Élysée,1,,Entire rental unit,Entire home/apt,96,within an hour,100%,48.87933,2.31491,Industrialisé,Aucun avis
+2785692,As a Parisian -  Monceau Courcelles,Élysée,1,,Private room in tiny home,Private room,176,,,48.88045,2.31161,Personnel,Aucun avis
+2892435,Rooftop Champs Elysées with unbelievable view,Élysée,2,,Entire rental unit,Entire home/apt,299,within an hour,100%,48.87046,2.31129,Personnel,Aucun avis
+3015969,Mezzanine à deux minutes des Champs,Élysée,1,,Private room in rental unit,Private room,0,,,48.873,2.30406,Personnel,Aucun avis
+3126320,3 bedrooms near Champs Elysées,Élysée,1,,Entire rental unit,Entire home/apt,53,,,48.87983,2.31621,Personnel,Aucun avis
