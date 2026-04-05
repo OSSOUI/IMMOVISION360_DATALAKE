@@ -5,7 +5,7 @@ import PIL.Image
 import time
 
 # --- 1. CONFIGURATION ---
-API_KEY = "AIzaSyB-X9Y1sVX_3cvf2sgzQ4ALaLtXw_jDEgY"
+API_KEY = "AIzaSyATSnSMsuGNzaI11FCms-RmiH9MlOml_f0"
 
 client = genai.Client(api_key=API_KEY)
 
