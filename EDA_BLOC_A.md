@@ -1,4 +1,4 @@
-1- Q1 — Concentration de l'offre entre les mains de quelques hôtes
+1. Q1 — Concentration de l'offre entre les mains de quelques hôtes
 Hypothèse mère : Machine à Cash
 
 
@@ -28,7 +28,7 @@ la concentration réelle.
 
 
 
-2- Q2 — Les biens les plus disponibles sont-ils les plus « industrialisés » visuellement ?
+2. Q2 — Les biens les plus disponibles sont-ils les plus « industrialisés » visuellement ?
 Hypothèse mère : Standardisation × Machine à Cash
 
 
@@ -52,7 +52,7 @@ availability_365 mesure les jours proposés à la réservation, pas les jours r�
 Le standardization_score est issu d'une IA (gemini-2.5-flash) dont la fiabilité n'est pas évaluée formellement ici. En production, il faudrait valider 
 ce score sur un échantillon annoté manuellement.
 
-3- Q3 — Le lien social se dégrade-t-il quand l'hôte est un professionnel ?
+3. Q3 — Le lien social se dégrade-t-il quand l'hôte est un professionnel ?
 Hypothèse mère : Déshumanisation
 
 Élément	Détail
@@ -70,7 +70,7 @@ La Maire raconte que « les voisins ne sont plus des voisins mais des biens loca
 de « boîte à clés », « code », « agence » vs « accueil », « rencontre ». Si ce score se dégrade systématiquement quand l'hôte gère beaucoup de biens,
  cela soutient l'idée que l'industrialisation de la gestion détruit le lien humain.
 
-4- Q4 — La réactivité « service client » distingue-t-elle les profils d'hôtes ?
+4. Q4 — La réactivité « service client » distingue-t-elle les profils d'hôtes ?
 Hypothèse mère : Déshumanisation
 
 Élément	Détail
